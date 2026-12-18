@@ -377,7 +377,7 @@
    "level": 4,
    "band1": "No clear position stated",
    "band4": "Position stated and sustained with evidence",
-   "date": "2026-12-19",
+   "date": "@today",
    "published": true,
    "notes": ""
   },
@@ -389,7 +389,7 @@
    "level": 3,
    "band1": "No sources used",
    "band4": "Sources chosen and quoted accurately",
-   "date": "2026-12-19",
+   "date": "@today",
    "published": true,
    "notes": ""
   },
@@ -401,7 +401,7 @@
    "level": 3,
    "band1": "No paragraphing",
    "band4": "Paragraphs build the argument step by step",
-   "date": "2026-12-19",
+   "date": "@today",
    "published": false,
    "notes": ""
   },
@@ -413,7 +413,7 @@
    "level": 4,
    "band1": "Frequent errors block meaning",
    "band4": "Accurate, varied sentences",
-   "date": "2026-12-19",
+   "date": "@today",
    "published": false,
    "notes": ""
   }
