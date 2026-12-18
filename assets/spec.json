@@ -1,0 +1,371 @@
+{
+ "id": "rubricmaker",
+ "package": "com.roidnet.rubricmaker",
+ "nameEn": "Rubric Maker: Marking Grid",
+ "nameAr": "صانع سلّم التقييم",
+ "shortNameEn": "Rubric Maker",
+ "taglineEn": "Criteria, four bands, a weighted total you can defend",
+ "taglineAr": "معايير وأربع مستويات ومجموع موزون يمكن الدفاع عنه",
+ "descriptionEn": "Build a marking rubric: criteria, weights, four performance bands and the weighted total, then export it as a PDF or CSV for the class. Offline, no account, Arabic and English.",
+ "readmeEn": "Write the criteria once, give each a weight, and mark on the grid. The app totals the weighted score, keeps the band descriptions you wrote, and exports the grid for students and for the file. Built for a teacher who has to justify a mark: no account, no server, no analytics.",
+ "signature": "rubricgrid",
+ "motif": "grid",
+ "homeVariant": "grid",
+ "defaultCurrency": "USD",
+ "freeLimit": 20,
+ "private": true,
+ "palette": {
+  "paper": "#F7F5F0",
+  "ink": "#1C1B18",
+  "primary": "#5A3E7A",
+  "accent": "#B8862F"
+ },
+ "record": {
+  "oneEn": "Criterion",
+  "oneAr": "معيار",
+  "manyEn": "Criteria",
+  "manyAr": "معايير",
+  "titleField": "criterion",
+  "amountField": "weight",
+  "dateField": "date",
+  "groupField": "task",
+  "doneField": "published"
+ },
+ "fields": [
+  {
+   "id": "criterion",
+   "type": "text",
+   "labelEn": "Criterion",
+   "labelAr": "المعيار",
+   "required": true,
+   "hintEn": "Argument and evidence",
+   "hintAr": "الحجة والدليل"
+  },
+  {
+   "id": "task",
+   "type": "text",
+   "labelEn": "Assignment",
+   "labelAr": "التكليف",
+   "required": true,
+   "hintEn": "Essay 2, lab report",
+   "hintAr": "المقال ٢، تقرير المختبر"
+  },
+  {
+   "id": "weight",
+   "type": "number",
+   "labelEn": "Weight %",
+   "labelAr": "الوزن %",
+   "hintEn": "Share of the total",
+   "hintAr": "حصة من المجموع"
+  },
+  {
+   "id": "level",
+   "type": "number",
+   "labelEn": "Level (1-4)",
+   "labelAr": "المستوى (١-٤)",
+   "hintEn": "Band the work reached",
+   "hintAr": "المستوى الذي بلغه العمل"
+  },
+  {
+   "id": "band1",
+   "type": "text",
+   "labelEn": "Band 1 means",
+   "labelAr": "المستوى ١ يعني",
+   "hintEn": "What is missing",
+   "hintAr": "ما هو ناقص"
+  },
+  {
+   "id": "band4",
+   "type": "text",
+   "labelEn": "Band 4 means",
+   "labelAr": "المستوى ٤ يعني",
+   "hintEn": "What excellent looks like",
+   "hintAr": "كيف يبدو الممتاز"
+  },
+  {
+   "id": "date",
+   "type": "date",
+   "labelEn": "Date",
+   "labelAr": "التاريخ"
+  },
+  {
+   "id": "published",
+   "type": "bool",
+   "labelEn": "Shared with students",
+   "labelAr": "شورك مع الطلاب"
+  },
+  {
+   "id": "notes",
+   "type": "text",
+   "labelEn": "Feedback",
+   "labelAr": "ملاحظة",
+   "hintEn": "One sentence the student can act on",
+   "hintAr": "جملة يمكن للطالب العمل بها"
+  }
+ ],
+ "tools": [
+  {
+   "id": "weighted",
+   "titleEn": "Weighted total",
+   "titleAr": "المجموع الموزون",
+   "bodyEn": "Level times weight, for one criterion.",
+   "bodyAr": "المستوى مضروباً في الوزن لمعيار واحد.",
+   "inputs": [
+    {
+     "id": "level",
+     "labelEn": "Level (1-4)",
+     "labelAr": "المستوى (١-٤)",
+     "type": "number"
+    },
+    {
+     "id": "weight",
+     "labelEn": "Weight %",
+     "labelAr": "الوزن %",
+     "type": "number"
+    }
+   ],
+   "formula": "percent",
+   "resultLabelEn": "Weighted",
+   "resultLabelAr": "موزون",
+   "unit": "number",
+   "noteEn": "Add the criteria, then divide by 100 for the final mark.",
+   "noteAr": "اجمع المعايير ثم اقسم على ١٠٠ للدرجة النهائية."
+  },
+  {
+   "id": "pct",
+   "titleEn": "Mark as a percentage",
+   "titleAr": "الدرجة كنسبة",
+   "bodyEn": "Points awarded out of points available.",
+   "bodyAr": "النقاط الممنوحة من النقاط المتاحة.",
+   "inputs": [
+    {
+     "id": "awarded",
+     "labelEn": "Awarded",
+     "labelAr": "الممنوح",
+     "type": "number"
+    },
+    {
+     "id": "available",
+     "labelEn": "Available",
+     "labelAr": "المتاح",
+     "type": "number"
+    }
+   ],
+   "formula": "yield",
+   "resultLabelEn": "Percent",
+   "resultLabelAr": "النسبة",
+   "unit": "number",
+   "noteEn": "A rubric total and a percentage should agree; if they do not, the weights are wrong.",
+   "noteAr": "مجموع السلّم والنسبة يجب أن يتفقا؛ وإن اختلفا فالأوزان خاطئة."
+  },
+  {
+   "id": "bands",
+   "titleEn": "Points per band",
+   "titleAr": "نقاط لكل مستوى",
+   "bodyEn": "The full weight divided into four bands.",
+   "bodyAr": "الوزن الكامل مقسوماً على أربعة مستويات.",
+   "inputs": [
+    {
+     "id": "weight",
+     "labelEn": "Weight",
+     "labelAr": "الوزن",
+     "type": "number"
+    },
+    {
+     "id": "bands",
+     "labelEn": "Bands",
+     "labelAr": "المستويات",
+     "type": "number"
+    }
+   ],
+   "formula": "divide",
+   "resultLabelEn": "Points a band",
+   "resultLabelAr": "نقاط لكل مستوى",
+   "unit": "number",
+   "noteEn": "Uneven bands are fine if you write down what each one means.",
+   "noteAr": "المستويات غير المتساوية مقبولة إن كتبت معنى كل واحد."
+  },
+  {
+   "id": "share",
+   "titleEn": "Weight check",
+   "titleAr": "فحص الأوزان",
+   "bodyEn": "The weight of one criterion as a share of all criteria.",
+   "bodyAr": "وزن معيار واحد كنسبة من مجموع المعايير.",
+   "inputs": [
+    {
+     "id": "weight",
+     "labelEn": "Criterion weight",
+     "labelAr": "وزن المعيار",
+     "type": "number"
+    },
+    {
+     "id": "total",
+     "labelEn": "Total weight",
+     "labelAr": "مجموع الأوزان",
+     "type": "number"
+    }
+   ],
+   "formula": "yield",
+   "resultLabelEn": "Share %",
+   "resultLabelAr": "الحصة %",
+   "unit": "number",
+   "noteEn": "If the shares do not add to 100, the rubric does not add to a mark.",
+   "noteAr": "إن لم تجمع الحصص ١٠٠ فالسلّم لا يجمع درجة."
+  }
+ ],
+ "content": {
+  "chapters": [
+   {
+    "id": "build",
+    "titleEn": "Build the rubric before the work",
+    "titleAr": "ابنِ السلّم قبل العمل",
+    "subtitleEn": "A rubric is a promise, not a post-mortem",
+    "subtitleAr": "السلّم وعد لا تشريح بعدي",
+    "items": [
+     {
+      "id": "criteria",
+      "titleEn": "Four criteria is usually enough",
+      "titleAr": "أربعة معايير تكفي عادة",
+      "bodyEn": "A rubric with twelve criteria is a checklist nobody reads. Four or five criteria, each with a weight, tells a student what to spend the next hour on.",
+      "bodyAr": "سلّم باثني عشر معياراً قائمة لا يقرأها أحد. أربعة أو خمسة معايير لكل منها وزن تخبر الطالب على ماذا يصرف الساعة القادمة.",
+      "tasks": [
+       {
+        "id": "t1",
+        "en": "Cut the rubric to five criteria",
+        "ar": "اختصر السلّم إلى خمسة معايير"
+       }
+      ]
+     },
+     {
+      "id": "observable",
+      "titleEn": "Each band describes what is there",
+      "titleAr": "كل مستوى يصف الموجود",
+      "bodyEn": "Band 4 is not 'excellent'; it says what excellent looks like in this task: a claim, three pieces of evidence, a counter-argument answered. Bands described as feelings cannot be marked consistently.",
+      "bodyAr": "المستوى ٤ ليس «ممتازاً»؛ بل يقول كيف يبدو الممتاز في هذا التكليف: دعوى وثلاثة أدلة وحجة مضادة يُرد عليها. والمستويات الموصوفة بالمشاعر لا تُصحح بثبات.",
+      "tasks": [
+       {
+        "id": "t1",
+        "en": "Rewrite one band as observable evidence",
+        "ar": "أعد كتابة مستوى كدليل ملاحظ"
+       }
+      ]
+     },
+     {
+      "id": "share",
+      "titleEn": "Share it before they write",
+      "titleAr": "شاركه قبل أن يكتبوا",
+      "bodyEn": "A rubric handed out with the task changes the work; the same rubric discovered at marking changes only the argument about the mark.",
+      "bodyAr": "سلّم يُوزع مع التكليف يغيّر العمل؛ والسلّم نفسه يُكتشف عند التصحيح لا يغيّر إلا الجدل حول الدرجة.",
+      "tasks": [
+       {
+        "id": "t1",
+        "en": "Give the rubric out with the task",
+        "ar": "وزّع السلّم مع التكليف"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "marking",
+    "titleEn": "Marking that holds up",
+    "titleAr": "تصحيح يصمد",
+    "subtitleEn": "Same evidence, same band",
+    "subtitleAr": "الدليل نفسه والمستوى نفسه",
+    "items": [
+     {
+      "id": "anonymous",
+      "titleEn": "Mark without names",
+      "titleAr": "صحح بلا أسماء",
+      "bodyEn": "Where the work allows it, mark without names first and attach names after. The same paragraph reads differently when you know who wrote it, and the rubric exists to stop that.",
+      "bodyAr": "حين يسمح العمل بذلك، صحح بلا أسماء ثم ألحق الأسماء. الفقرة نفسها تُقرأ مختلفة حين تعرف كاتبها، والسلّم موجود لمنع ذلك.",
+      "tasks": [
+       {
+        "id": "t1",
+        "en": "Mark one set without names",
+        "ar": "صحح مجموعة بلا أسماء"
+       }
+      ]
+     },
+     {
+      "id": "feedback",
+      "titleEn": "One sentence they can act on",
+      "titleAr": "جملة يمكن العمل بها",
+      "bodyEn": "Feedback that changes the next piece of work names one thing to do differently. 'Good effort' and 'needs more analysis' change nothing; 'state your claim in the first sentence' does.",
+      "bodyAr": "الملاحظة التي تغيّر العمل القادم تسمي شيئاً واحداً لفعله مختلفاً. «جهد جيد» و«يحتاج تحليلاً أكثر» لا تغيّران شيئاً؛ «اذكر دعواك في الجملة الأولى» تفعل.",
+      "tasks": [
+       {
+        "id": "t1",
+        "en": "Write one actionable sentence per student",
+        "ar": "اكتب جملة قابلة للتنفيذ لكل طالب"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "records",
+    "titleEn": "Records a parent can read",
+    "titleAr": "سجلات يقرأها ولي الأمر",
+    "subtitleEn": "The grid is the evidence",
+    "subtitleAr": "الشبكة هي الدليل",
+    "items": [
+     {
+      "id": "export",
+      "titleEn": "Export the grid, not just the mark",
+      "titleAr": "صدّر الشبكة لا الدرجة فقط",
+      "bodyEn": "A mark without the grid invites an argument; the grid shows which criterion lost the points. Export the grid as PDF for the file and CSV when you want to look at a class across tasks.",
+      "bodyAr": "درجة بلا شبكة تفتح جدلاً؛ والشبكة تُظهر أي معيار خسر النقاط. صدّر الشبكة PDF للملف وCSV حين تريد النظر إلى صف عبر التكاليف.",
+      "tasks": [
+       {
+        "id": "t1",
+        "en": "Export one marked grid as PDF",
+        "ar": "صدّر شبكة مصححة كـPDF"
+       }
+      ]
+     },
+     {
+      "id": "local",
+      "titleEn": "On this device only",
+      "titleAr": "على هذا الجهاز فقط",
+      "bodyEn": "Criteria and marks stay on this phone. No account, no sync, no server: the export is the record the school keeps.",
+      "bodyAr": "المعايير والدرجات تبقى على هذا الهاتف. لا حساب ولا مزامنة ولا خادم: التصدير هو السجل الذي تحفظه المدرسة.",
+      "tasks": [
+       {
+        "id": "t1",
+        "en": "Keep the exported PDF with the class record",
+        "ar": "احفظ PDF المصدَّر مع سجل الصف"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "tabs": [
+  {
+   "id": "home",
+   "labelEn": "Grid",
+   "labelAr": "الشبكة",
+   "icon": "grid"
+  },
+  {
+   "id": "records",
+   "labelEn": "Criteria",
+   "labelAr": "المعايير",
+   "icon": "rules"
+  },
+  {
+   "id": "tools",
+   "labelEn": "Tools",
+   "labelAr": "الأدوات",
+   "icon": "tools"
+  },
+  {
+   "id": "settings",
+   "labelEn": "Settings",
+   "labelAr": "الإعدادات",
+   "icon": "settings"
+  }
+ ]
+}
