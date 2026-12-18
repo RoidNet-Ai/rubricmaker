@@ -367,5 +367,55 @@
    "labelAr": "الإعدادات",
    "icon": "settings"
   }
+ ],
+ "examples": [
+  {
+   "id": "1",
+   "criterion": "Thesis and argument",
+   "task": "Persuasive essay",
+   "weight": 30,
+   "level": 4,
+   "band1": "No clear position stated",
+   "band4": "Position stated and sustained with evidence",
+   "date": "2026-12-19",
+   "published": true,
+   "notes": ""
+  },
+  {
+   "id": "2",
+   "criterion": "Use of evidence",
+   "task": "Persuasive essay",
+   "weight": 30,
+   "level": 3,
+   "band1": "No sources used",
+   "band4": "Sources chosen and quoted accurately",
+   "date": "2026-12-19",
+   "published": true,
+   "notes": ""
+  },
+  {
+   "id": "3",
+   "criterion": "Organisation",
+   "task": "Persuasive essay",
+   "weight": 20,
+   "level": 3,
+   "band1": "No paragraphing",
+   "band4": "Paragraphs build the argument step by step",
+   "date": "2026-12-19",
+   "published": false,
+   "notes": ""
+  },
+  {
+   "id": "4",
+   "criterion": "Language and grammar",
+   "task": "Persuasive essay",
+   "weight": 20,
+   "level": 4,
+   "band1": "Frequent errors block meaning",
+   "band4": "Accurate, varied sentences",
+   "date": "2026-12-19",
+   "published": false,
+   "notes": ""
+  }
  ]
 }
