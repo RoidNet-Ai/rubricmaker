@@ -417,5 +417,15 @@
    "published": false,
    "notes": ""
   }
- ]
+ ],
+ "strings": {
+  "en": {
+   "exportTitle": "Export the rubric",
+   "exportBody": "One file with every criterion, its weight and its bands. CSV opens in a spreadsheet; PDF is the one you print."
+  },
+  "ar": {
+   "exportTitle": "تصدير التقييم",
+   "exportBody": "ملف واحد فيه كل معيار ووزنه ومستوياته. CSV يفتح في جدول، وPDF هو ما تطبعه."
+  }
+ }
 }
