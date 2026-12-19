@@ -31,7 +31,7 @@ No account, no server, no analytics.
 - PDF and CSV export
 - Arabic and English, offline
 
-Free for up to 20 criteria. One purchase removes the ads and lifts that limit.
+The app holds up to 20 criteria as it stands. The one-time Pro unlock removes the ads and lifts that limit.
 
 Arabic:
 
@@ -47,7 +47,7 @@ Arabic:
 - تصدير PDF وCSV
 - العربية والإنجليزية، دون إنترنت
 
-مجاني حتى 20 معياراً. عملية شراء واحدة تزيل الإعلانات وترفع هذا الحد.
+يحفظ التطبيق ما يصل إلى 20 معياراً كما هو. وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع هذا الحد.
 
 ## App Store
 
@@ -63,8 +63,8 @@ Arabic:
 
 ### Keywords (limit 100 characters, comma separated, no spaces after commas)
 
-    EN  rubric,marking grid,grading rubric,assessment criteria,weighted score,teacher,offline
-    AR  سلّم تقييم,شبكة تصحيح,معايير التقييم,درجة موزونة,معلم,دون إنترنت
+    EN  criteria,grading,assessment,bands,scores,classroom,offline,arabic
+    AR  معايير,تصحيح,مستويات,درجات,صف,دون,إنترنت,عربي
 
 ### Description
 
@@ -76,7 +76,7 @@ two blocks. No separate text is kept, so the two stores cannot drift.
 - Contains ads: yes, a banner. It is non-personalised only, and the app requests
   no tracking permission, so the page states no tracking and no ATT prompt.
 - In-app purchases: one, `pro_lifetime`, a one-time 6.99 USD unlock. It removes
-  the ads and lifts the free limit of 20 criteria.
+  the ads and lifts the limit of 20 criteria.
 - No account, no sign-in, no server, no analytics. Works offline.
 
 ## What this copy does not claim
