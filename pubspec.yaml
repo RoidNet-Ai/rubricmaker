@@ -1,5 +1,5 @@
 name: rubricmaker
-description: "A rent ledger for landlords with one to ten units: payments, deposits, repairs and a statement per unit. Offline, no account, Arabic and English."
+description: "Build a marking rubric: criteria, weights, four performance bands and the weighted total, then export it as a PDF or CSV for the class."
 publish_to: 'none'
 version: 1.0.0+1
 
