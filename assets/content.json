@@ -5,7 +5,7 @@
    "titleEn": "Build the rubric before the work",
    "titleAr": "ابنِ السلّم قبل العمل",
    "subtitleEn": "A rubric is a promise, not a post-mortem",
-   "subtitleAr": "السلّم وعد لا تشريح بعدي",
+   "subtitleAr": "السلّم وعد لا تشريح لاحق",
    "items": [
     {
      "id": "criteria",
@@ -100,7 +100,7 @@
      "titleEn": "Export the grid, not just the mark",
      "titleAr": "صدّر الشبكة لا الدرجة فقط",
      "bodyEn": "A mark without the grid invites an argument; the grid shows which criterion lost the points. Export the grid as PDF for the file and CSV when you want to look at a class across tasks.",
-     "bodyAr": "درجة بلا شبكة تفتح جدلاً؛ والشبكة تُظهر أي معيار خسر النقاط. صدّر الشبكة PDF للملف وCSV حين تريد النظر إلى صف عبر التكاليف.",
+     "bodyAr": "درجة بلا شبكة تفتح جدلاً؛ والشبكة تُظهر أي معيار خسر النقاط. صدّر الشبكة PDF للملف وCSV حين تريد النظر إلى صف عبر التكليفات.",
      "tasks": [
       {
        "id": "t1",
