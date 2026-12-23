@@ -138,7 +138,7 @@ void main() {
 
   // Pinned for the same reason as the English shot: the surface draws the day it
   // was signed, so an unpinned golden is a picture of the day the test ran.
-  final DateTime kShotAt = DateTime(2026, 12, 23, 10, 0);
+  final DateTime kShotAt = DateTime(2026, 12, 20, 8, 55);
 
   testWidgets('the signature surface in Arabic', (tester) => withClock(Clock.fixed(kShotAt), () async {
     debugDisableShadows = false;

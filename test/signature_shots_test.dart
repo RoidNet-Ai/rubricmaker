@@ -139,7 +139,7 @@ void main() {
   // The signature surface draws the day it was signed, so the golden was a picture
   // of the day the test ran. Pinned: the frame is the same on every day, and the
   // golden is a picture of the app.
-  final DateTime kShotAt = DateTime(2026, 12, 23, 10, 0);
+  final DateTime kShotAt = DateTime(2026, 12, 20, 8, 55);
 
   testWidgets('home screen with the signature surface', (tester) => withClock(Clock.fixed(kShotAt), () async {
     debugDisableShadows = false;
