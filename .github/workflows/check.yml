@@ -5,6 +5,9 @@ name: Check
 # A README edit does not trigger it; only code and dependencies do.
 
 on:
+  # Re-runnable on demand: this check went red on a shared-verifier bug and could
+  # not be re-run without a commit that touched one of the paths below.
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
