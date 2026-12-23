@@ -2,6 +2,7 @@
 import 'dart:convert';
 
 import 'package:flutter/services.dart';
+import 'package:clock/clock.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -135,7 +136,12 @@ void main() {
     await _loadFonts();
   });
 
-  testWidgets('home screen with the signature surface', (tester) async {
+  // The signature surface draws the day it was signed, so the golden was a picture
+  // of the day the test ran. Pinned: the frame is the same on every day, and the
+  // golden is a picture of the app.
+  final DateTime kShotAt = DateTime(2026, 12, 23, 10, 0);
+
+  testWidgets('home screen with the signature surface', (tester) => withClock(Clock.fixed(kShotAt), () async {
     debugDisableShadows = false;
     final controller = await _boot();
     _size(tester);
@@ -146,5 +152,5 @@ void main() {
       matchesGoldenFile('goldens/signature.png'),
     );
     debugDisableShadows = true;
-  });
+  }));
 }
